@@ -1,0 +1,26 @@
+{
+  "name": "bangladesh-payment-discord-bot",
+  "version": "1.0.0",
+  "description": "Ultra Pro Bangladesh payment Discord bot with QR payment sessions, MongoDB persistence, and admin verification workflows.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "setup:env": "node scripts/setup-env.js",
+    "setup:env:ci": "node scripts/setup-env.js --yes --force",
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy:commands": "node scripts/deploy-commands.js",
+    "lint": "node --check src/index.js && node --check scripts/deploy-commands.js && node --check scripts/setup-env.js"
+  },
+  "dependencies": {
+    "@discordjs/rest": "^2.4.3",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "mongoose": "^8.9.5",
+    "pdfkit": "^0.15.2",
+    "qrcode": "^1.5.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
